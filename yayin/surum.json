@@ -6,11 +6,11 @@
   "sha256": "a48f264c7edd04cc3e988c5861853be0d0529b143b638a3253de90249bc91f26",
   "imza": "4782f012516deb68e63fed8b827de9307a9e6b1bde11603811500db35074203d037d56199be871676a533e899f404add5ede44a788608899f9b29c78275b1009",
   "exe": {
-    "surum": "1.1.7",
+    "surum": "1.1.8",
     "tarih": "2026-12-20",
     "notlar": "Yeni ekran düzeni: başlık ve araç çubuğu tek satırda; İlanlar sekmesinde filtreleri gizleme, seçili filtreler etiket olarak (idare adı tam), sürüklenebilir ve daralan idare paneli, idare aramada eşleşme sayısı, odak modu (F11). Belge arama artık Belge ara düğmesinin açılır penceresinde. EKAP çok sık istek (HTTP 429) durumunda program kendisi bekleyip yeniden dener; iki sarı uyarı yerine tek bilgi mesajı ve bir sonraki deneme saati çıkar, açılışta tüm liste baştan taranmaz. EKAP sorgu kotası dolunca EKAP'ın mesajı ve güvenlik kontrolü durumu gösterilir, güvenlik kontrolü gerekince EKAP penceresi kendiliğinden ekrana gelir, kontrolü geçince program kendisi devam eder; programın EKAP penceresi kapanırsa hemen yeniden açılır. Doğrudan Temin taramasının hiç çalışmamasına yol açan hata giderildi; izleme durduktan sonra Şimdi Tara ve pencereyi kapatma yeniden çalışır. Güvenlik kontrolü tarama sırasında düşerse uzun mola yerine doğrulama istenir. Uyarılar penceresine Panoya Kopyala düğmesi eklendi. Kayıtlarınız korunur.",
-    "paket": "https://github.com/onurgur123-rgb/ekap/releases/download/v1.1.7/EKAP_Izleyici_Exe.zip",
-    "sha256": "f047abb974bc890d1ab1de4df630b2723d5533d21b11dc227a4778e3ed5ebec8",
-    "imza": "0d7ce607da2e4ac5841f6ef69f3bc5955498c92ed6fe69f87d5417d7e5dda9676fc1e013c270d056b41b081f1ac8ad4ca2e3ebce70d4708232fe21c0695a6905"
+    "paket": "https://github.com/onurgur123-rgb/ekap/releases/download/v1.1.8/EKAP_Izleyici_Exe.zip",
+    "sha256": "a13f93b22095077bfb9645c759ca9717a72606e8a3598bf02c64fc4d27ab8d93",
+    "imza": "1324f28921759e5d5d5f6142b901a0afc4286f86b74bd454a70b2b26c7472c0d57cee7964f386c4b2ef43d16bc99376a9ad487a821aca00b8f0f45fa605f2202"
   }
 }
