@@ -3,14 +3,14 @@
   "tarih": "2026-10-02",
   "notlar": "Güvenlik güncellemesi: EKAP İzleyici yeni, daha güvenli sürüme geçiyor. Kayıtlarınız korunur; Python artık gerekmez. Güncellemeden sonra programı yeniden açın ve 'Şimdi Geç'e basın.",
   "paket": "https://raw.githubusercontent.com/onurgur123-rgb/ekap/main/yayin/EKAP_Izleyici_Kurulum.zip",
-  "sha256": "551672d8019bea96c50e0edf7b2f43d00aa99a70b844ff4a7289e83177c7813a",
-  "imza": "824e44cb5d47fa25e10ee527e15265ce9352ba936790c57129d1331fcbcaa17abb38783cb76d6eafd1a8456b198eb235265d1d92d7fa1332917e02634a720d08",
+  "sha256": "a48f264c7edd04cc3e988c5861853be0d0529b143b638a3253de90249bc91f26",
+  "imza": "4782f012516deb68e63fed8b827de9307a9e6b1bde11603811500db35074203d037d56199be871676a533e899f404add5ede44a788608899f9b29c78275b1009",
   "exe": {
-    "surum": "1.1.5",
-    "tarih": "2026-10-30",
-    "notlar": "EKAP doğrulaması düşünce tarama artık 1 saat beklemiyor: pencere açık kalır, doğrulayınca hemen tarar. İlanlar OKAS koduyla da eşleşiyor; adında anahtar kelime geçmeyen ilan, kodu tutuyorsa fırsat olarak bildirilir. Rakip toplama EKAP \"çok sık istek\" (HTTP 429) dediğinde 30 dakika ara veriyor, veri kaybolmuyor; ihale taraması etkilenmez.",
-    "paket": "https://github.com/onurgur123-rgb/ekap/releases/download/v1.1.5/EKAP_Izleyici_Exe.zip",
-    "sha256": "be125c724abc1b17355084e7d7115b69d98827e3620fd5119eec1f84eb5c85a7",
-    "imza": "e99b627895b4b65fb3cf48d09744de5e3bd8614bfddd547d3a31b8856a9f7879593f73a348e1618e8049544bebe3e7058922c3454c646da2d8a91375c543ba00"
+    "surum": "1.1.6",
+    "tarih": "2026-12-20",
+    "notlar": "Yeni ekran düzeni: başlık ve araç çubuğu tek satırda; İlanlar sekmesinde filtreleri gizleme, seçili filtreler etiket olarak (idare adı tam), sürüklenebilir ve daralan idare paneli, idare aramada eşleşme sayısı, odak modu (F11). Belge arama artık Belge ara düğmesinin açılır penceresinde. Kayıtlarınız korunur.",
+    "paket": "https://github.com/onurgur123-rgb/ekap/releases/download/v1.1.6/EKAP_Izleyici_Exe.zip",
+    "sha256": "7b105996d828fc98f31f0e5174c6f0b94700d3145aa1a63d09afa7631b8f38de",
+    "imza": "7f290d562e9a0b4e5f490b43ded38fe2cec95aaa48051a2f2c7c11222586836dfc88923b5c79dc09cee9aad8b5b4c39575858c355bb90ed661c26e7629cea60c"
   }
 }
